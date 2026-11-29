@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:17:08.191Z",
+  "updatedAt": "2026-11-29T14:57:06.021Z",
   "daily": {
     "ok": true,
     "lastUpdate": "2026.11.27 16:26",
@@ -56,7 +56,7 @@
   },
   "stock": {
     "ok": true,
-    "orderAlarm": 5,
+    "orderAlarm": 6,
     "expiryTotal": 12,
     "stockoutRisk": 1,
     "gonguExpiry": 3,
