@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:51:06.826Z",
+  "updatedAt": "2026-12-01T05:26:03.553Z",
   "daily": {
     "ok": true,
     "lastUpdate": "2026.11.30 16:52",
@@ -56,16 +56,16 @@
   },
   "stock": {
     "ok": true,
-    "orderAlarm": 8,
-    "expiryTotal": 12,
+    "orderAlarm": 5,
+    "expiryTotal": 14,
     "stockoutRisk": 1,
     "gonguExpiry": 4,
     "expiry3m": 6,
     "expiry6m": 0,
     "expiry9m": 5,
     "expiry12m": 5,
-    "expiry14m": 3,
-    "totalAmount": 4020000000,
+    "expiry14m": 5,
+    "totalAmount": 4560000000,
     "skuCount": 83
   }
 }
