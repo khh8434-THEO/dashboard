@@ -1,57 +1,57 @@
 {
-  "updatedAt": "2026-12-02T01:01:10.166Z",
+  "updatedAt": "2026-12-02T23:46:03.323Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.01 16:18",
-    "period": "11월 1일 ~ 30일",
-    "todayRevenue": 39120000,
-    "monthRevenue": 1250000000,
-    "ytdRevenue": 19350000000,
-    "monthForecast": 1250000000,
+    "lastUpdate": "2026.12.02 16:16",
+    "period": "12월 1일 ~ 1일",
+    "todayRevenue": 95860000,
+    "monthRevenue": 95860000,
+    "ytdRevenue": 19450000000,
+    "monthForecast": 2970000000,
     "top5": [
       {
-        "brand": "박약다식",
-        "name": "오메츄",
-        "dailyRevenue": 4880000,
-        "dailyQty": 146
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 맥스 60",
+        "dailyRevenue": 23720000,
+        "dailyQty": 1004
       },
       {
-        "brand": "데이타민",
-        "name": "초임계 알티지 오메가3 1000",
-        "dailyRevenue": 4570000,
-        "dailyQty": 282
+        "brand": "박약다식",
+        "name": "오늘도 맑아연",
+        "dailyRevenue": 9940000,
+        "dailyQty": 476
       },
       {
         "brand": "데이타민",
         "name": "칼마디K2 미네랄",
-        "dailyRevenue": 4190000,
-        "dailyQty": 115
+        "dailyRevenue": 8460000,
+        "dailyQty": 233
+      },
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 슈퍼플러스 100",
+        "dailyRevenue": 8300000,
+        "dailyQty": 242
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "폴라초임계오메가3",
-        "dailyRevenue": 3490000,
-        "dailyQty": 354
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "프로바이오 에스엘비(SLB)",
-        "dailyRevenue": 3100000,
-        "dailyQty": 81
+        "name": "액티브비큐텐",
+        "dailyRevenue": 5790000,
+        "dailyQty": 214
       }
     ]
   },
   "weekly": {
     "ok": true,
-    "baseDate": "2026년 11월 26일",
-    "weekLabel": "2026년 48주차",
-    "pbMonthShipment": 1021000000,
-    "pbYtdShipment": 17060000000,
-    "gbMonth": 4830000000,
-    "gbYtd": 76560000000,
-    "targetAchievement": "80.9%",
+    "baseDate": "2026년 12월 2일",
+    "weekLabel": "2026년 49주차",
+    "pbMonthShipment": 72000000,
+    "pbYtdShipment": 17270000000,
+    "gbMonth": 360000000,
+    "gbYtd": 77430000000,
+    "targetAchievement": "81.3%",
     "annualTarget": 55000000000,
-    "annualAchievement": "73.5%",
+    "annualAchievement": "73.9%",
     "period": "2026년 누적"
   },
   "stock": {
@@ -59,13 +59,13 @@
     "orderAlarm": 6,
     "expiryTotal": 14,
     "stockoutRisk": 2,
-    "gonguExpiry": 4,
+    "gonguExpiry": 3,
     "expiry3m": 6,
     "expiry6m": 0,
     "expiry9m": 5,
     "expiry12m": 5,
     "expiry14m": 5,
-    "totalAmount": 4530000000,
+    "totalAmount": 4510000000,
     "skuCount": 83
   }
 }
