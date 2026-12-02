@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-01T05:26:03.553Z",
+  "updatedAt": "2026-12-02T01:01:10.166Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.11.30 16:52",
+    "lastUpdate": "2026.12.01 16:18",
     "period": "11월 1일 ~ 30일",
-    "todayRevenue": 29890000,
-    "monthRevenue": 1230000000,
-    "ytdRevenue": 19330000000,
-    "monthForecast": 1230000000,
+    "todayRevenue": 39120000,
+    "monthRevenue": 1250000000,
+    "ytdRevenue": 19350000000,
+    "monthForecast": 1250000000,
     "top5": [
+      {
+        "brand": "박약다식",
+        "name": "오메츄",
+        "dailyRevenue": 4880000,
+        "dailyQty": 146
+      },
+      {
+        "brand": "데이타민",
+        "name": "초임계 알티지 오메가3 1000",
+        "dailyRevenue": 4570000,
+        "dailyQty": 282
+      },
       {
         "brand": "데이타민",
         "name": "칼마디K2 미네랄",
-        "dailyRevenue": 6130000,
-        "dailyQty": 164
+        "dailyRevenue": 4190000,
+        "dailyQty": 115
       },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 3270000,
-        "dailyQty": 167
+        "dailyRevenue": 3490000,
+        "dailyQty": 354
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "테라큐민 프라임 70",
-        "dailyRevenue": 3120000,
-        "dailyQty": 130
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "마그듀오 K2",
-        "dailyRevenue": 2510000,
-        "dailyQty": 125
-      },
-      {
-        "brand": "박약다식",
-        "name": "D를 담다 츄어블 2000IU",
-        "dailyRevenue": 2160000,
-        "dailyQty": 160
+        "name": "프로바이오 에스엘비(SLB)",
+        "dailyRevenue": 3100000,
+        "dailyQty": 81
       }
     ]
   },
@@ -56,16 +56,16 @@
   },
   "stock": {
     "ok": true,
-    "orderAlarm": 5,
+    "orderAlarm": 6,
     "expiryTotal": 14,
-    "stockoutRisk": 1,
+    "stockoutRisk": 2,
     "gonguExpiry": 4,
     "expiry3m": 6,
     "expiry6m": 0,
     "expiry9m": 5,
     "expiry12m": 5,
     "expiry14m": 5,
-    "totalAmount": 4560000000,
+    "totalAmount": 4530000000,
     "skuCount": 83
   }
 }
