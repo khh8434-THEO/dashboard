@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-02T23:46:03.323Z",
+  "updatedAt": "2026-12-03T23:27:42.787Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.02 16:16",
-    "period": "12월 1일 ~ 1일",
-    "todayRevenue": 95860000,
-    "monthRevenue": 95860000,
-    "ytdRevenue": 19450000000,
-    "monthForecast": 2970000000,
+    "lastUpdate": "2026.12.03 16:17",
+    "period": "12월 1일 ~ 3일",
+    "todayRevenue": 53160000,
+    "monthRevenue": 180000000,
+    "ytdRevenue": 19540000000,
+    "monthForecast": 1870000000,
     "top5": [
       {
         "brand": "한독 테라큐민",
         "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 23720000,
-        "dailyQty": 1004
+        "dailyRevenue": 12430000,
+        "dailyQty": 524
       },
       {
         "brand": "박약다식",
         "name": "오늘도 맑아연",
-        "dailyRevenue": 9940000,
-        "dailyQty": 476
+        "dailyRevenue": 5010000,
+        "dailyQty": 240
+      },
+      {
+        "brand": "데이타민",
+        "name": "초임계 알티지 오메가3 1000",
+        "dailyRevenue": 3880000,
+        "dailyQty": 237
       },
       {
         "brand": "데이타민",
         "name": "칼마디K2 미네랄",
-        "dailyRevenue": 8460000,
-        "dailyQty": 233
-      },
-      {
-        "brand": "한독 테라큐민",
-        "name": "한독 테라큐민 슈퍼플러스 100",
-        "dailyRevenue": 8300000,
-        "dailyQty": 242
+        "dailyRevenue": 3800000,
+        "dailyQty": 103
       },
       {
         "brand": "YDY뉴트리션",
         "name": "액티브비큐텐",
-        "dailyRevenue": 5790000,
-        "dailyQty": 214
+        "dailyRevenue": 3580000,
+        "dailyQty": 136
       }
     ]
   },
@@ -56,16 +56,16 @@
   },
   "stock": {
     "ok": true,
-    "orderAlarm": 6,
-    "expiryTotal": 14,
-    "stockoutRisk": 2,
-    "gonguExpiry": 3,
-    "expiry3m": 6,
-    "expiry6m": 0,
-    "expiry9m": 5,
-    "expiry12m": 5,
-    "expiry14m": 5,
-    "totalAmount": 4510000000,
-    "skuCount": 83
+    "orderAlarm": null,
+    "expiryTotal": null,
+    "stockoutRisk": null,
+    "gonguExpiry": null,
+    "expiry3m": null,
+    "expiry6m": null,
+    "expiry9m": null,
+    "expiry12m": null,
+    "expiry14m": null,
+    "totalAmount": null,
+    "skuCount": null
   }
 }
