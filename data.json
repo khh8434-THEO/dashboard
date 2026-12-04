@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-03T23:27:42.787Z",
+  "updatedAt": "2026-12-04T12:41:53.838Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.03 16:17",
+    "lastUpdate": "2026.12.04 16:52",
     "period": "12월 1일 ~ 3일",
-    "todayRevenue": 53160000,
-    "monthRevenue": 180000000,
-    "ytdRevenue": 19540000000,
-    "monthForecast": 1870000000,
+    "todayRevenue": 59500000,
+    "monthRevenue": 210000000,
+    "ytdRevenue": 19560000000,
+    "monthForecast": 2150000000,
     "top5": [
+      {
+        "brand": "YDY뉴트리션",
+        "name": "폴라초임계오메가3 밸류팩",
+        "dailyRevenue": 9750000,
+        "dailyQty": 294
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "파이토 레드큐민",
+        "dailyRevenue": 7980000,
+        "dailyQty": 291
+      },
       {
         "brand": "한독 테라큐민",
         "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 12430000,
-        "dailyQty": 524
+        "dailyRevenue": 7350000,
+        "dailyQty": 310
+      },
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 슈퍼플러스 100",
+        "dailyRevenue": 3920000,
+        "dailyQty": 114
       },
       {
         "brand": "박약다식",
         "name": "오늘도 맑아연",
-        "dailyRevenue": 5010000,
-        "dailyQty": 240
-      },
-      {
-        "brand": "데이타민",
-        "name": "초임계 알티지 오메가3 1000",
-        "dailyRevenue": 3880000,
-        "dailyQty": 237
-      },
-      {
-        "brand": "데이타민",
-        "name": "칼마디K2 미네랄",
-        "dailyRevenue": 3800000,
-        "dailyQty": 103
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "액티브비큐텐",
-        "dailyRevenue": 3580000,
-        "dailyQty": 136
+        "dailyRevenue": 3270000,
+        "dailyQty": 152
       }
     ]
   },
