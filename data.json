@@ -1,57 +1,57 @@
 {
-  "updatedAt": "2026-12-09T07:34:08.493Z",
+  "updatedAt": "2026-12-10T12:42:23.239Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.08 17:04",
-    "period": "12월 1일 ~ 8일",
-    "todayRevenue": 58380000,
-    "monthRevenue": 390000000,
-    "ytdRevenue": 19750000000,
-    "monthForecast": 1520000000,
+    "lastUpdate": "2026.12.10 16:12",
+    "period": "12월 1일 ~ 9일",
+    "todayRevenue": 35080000,
+    "monthRevenue": 450000000,
+    "ytdRevenue": 19800000000,
+    "monthForecast": 1550000000,
     "top5": [
       {
         "brand": "데이타민",
+        "name": "초임계 알티지 오메가3 1000",
+        "dailyRevenue": 6850000,
+        "dailyQty": 431
+      },
+      {
+        "brand": "데이타민",
         "name": "칼마디K2 미네랄",
-        "dailyRevenue": 7950000,
-        "dailyQty": 211
+        "dailyRevenue": 5570000,
+        "dailyQty": 145
       },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 7950000,
-        "dailyQty": 726
-      },
-      {
-        "brand": "한독 테라큐민",
-        "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 5890000,
-        "dailyQty": 248
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "액티브비큐텐",
-        "dailyRevenue": 3600000,
-        "dailyQty": 261
+        "dailyRevenue": 3960000,
+        "dailyQty": 206
       },
       {
         "brand": "YDY뉴트리션",
         "name": "마그듀오 K2",
-        "dailyRevenue": 3490000,
-        "dailyQty": 199
+        "dailyRevenue": 2800000,
+        "dailyQty": 147
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "액티브비큐텐",
+        "dailyRevenue": 2200000,
+        "dailyQty": 78
       }
     ]
   },
   "weekly": {
     "ok": true,
-    "baseDate": "2026년 12월 2일",
-    "weekLabel": "2026년 49주차",
-    "pbMonthShipment": 72000000,
+    "baseDate": "2026년 12월 9일",
+    "weekLabel": "2026년 50주차",
+    "pbMonthShipment": 340000000,
     "pbYtdShipment": 17270000000,
-    "gbMonth": 360000000,
+    "gbMonth": 1,
     "gbYtd": 77430000000,
-    "targetAchievement": "81.3%",
+    "targetAchievement": "85.8%",
     "annualTarget": 55000000000,
-    "annualAchievement": "73.9%",
+    "annualAchievement": "77.9%",
     "period": "2026년 누적"
   },
   "stock": {
