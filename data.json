@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-13T22:32:12.398Z",
+  "updatedAt": "2026-12-14T10:25:19.327Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.11 18:39",
-    "period": "12월 1일 ~ 11일",
-    "todayRevenue": 40760000,
-    "monthRevenue": 510000000,
-    "ytdRevenue": 19860000000,
-    "monthForecast": 1420000000,
+    "lastUpdate": "2026.12.14 17:45",
+    "period": "12월 1일 ~ 13일",
+    "todayRevenue": 34480000,
+    "monthRevenue": 580000000,
+    "ytdRevenue": 19930000000,
+    "monthForecast": 1380000000,
     "top5": [
-      {
-        "brand": "YDY뉴트리션",
-        "name": "폴라초임계오메가3",
-        "dailyRevenue": 9340000,
-        "dailyQty": 790
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "액티브비큐텐",
-        "dailyRevenue": 4460000,
-        "dailyQty": 203
-      },
-      {
-        "brand": "데이타민",
-        "name": "초임계 알티지 오메가3 1000",
-        "dailyRevenue": 3620000,
-        "dailyQty": 221
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "마그듀오 K2",
-        "dailyRevenue": 3530000,
-        "dailyQty": 385
-      },
       {
         "brand": "데이타민",
         "name": "칼마디K2 미네랄",
-        "dailyRevenue": 3220000,
-        "dailyQty": 85
+        "dailyRevenue": 5840000,
+        "dailyQty": 156
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "폴라초임계오메가3",
+        "dailyRevenue": 4180000,
+        "dailyQty": 217
+      },
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 맥스 60",
+        "dailyRevenue": 3110000,
+        "dailyQty": 132
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "테라큐민 프라임 70",
+        "dailyRevenue": 2490000,
+        "dailyQty": 114
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "테라큐민 부스터 100",
+        "dailyRevenue": 2100000,
+        "dailyQty": 71
       }
     ]
   },
