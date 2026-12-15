@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-14T10:25:19.327Z",
+  "updatedAt": "2026-12-15T08:13:56.665Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.14 17:45",
-    "period": "12월 1일 ~ 13일",
-    "todayRevenue": 34480000,
-    "monthRevenue": 580000000,
-    "ytdRevenue": 19930000000,
-    "monthForecast": 1380000000,
+    "lastUpdate": "2026.12.15 16:19",
+    "period": "12월 1일 ~ 14일",
+    "todayRevenue": 34460000,
+    "monthRevenue": 610000000,
+    "ytdRevenue": 19970000000,
+    "monthForecast": 1360000000,
     "top5": [
-      {
-        "brand": "데이타민",
-        "name": "칼마디K2 미네랄",
-        "dailyRevenue": 5840000,
-        "dailyQty": 156
-      },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 4180000,
-        "dailyQty": 217
+        "dailyRevenue": 4610000,
+        "dailyQty": 247
       },
       {
-        "brand": "한독 테라큐민",
-        "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 3110000,
+        "brand": "YDY뉴트리션",
+        "name": "퓨어 리포좀 글루타치온",
+        "dailyRevenue": 3520000,
+        "dailyQty": 199
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "파이토 레드큐민",
+        "dailyRevenue": 2660000,
+        "dailyQty": 171
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "마그듀오 K2",
+        "dailyRevenue": 2430000,
         "dailyQty": 132
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "테라큐민 프라임 70",
-        "dailyRevenue": 2490000,
-        "dailyQty": 114
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "테라큐민 부스터 100",
-        "dailyRevenue": 2100000,
-        "dailyQty": 71
+        "name": "액티브비큐텐",
+        "dailyRevenue": 2410000,
+        "dailyQty": 72
       }
     ]
   },
