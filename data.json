@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-16T04:04:30.190Z",
+  "updatedAt": "2026-12-16T15:46:33.548Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.15 16:19",
-    "period": "12월 1일 ~ 14일",
-    "todayRevenue": 34460000,
-    "monthRevenue": 610000000,
-    "ytdRevenue": 19970000000,
-    "monthForecast": 1360000000,
+    "lastUpdate": "2026.12.16 17:03",
+    "period": "12월 1일 ~ 16일",
+    "todayRevenue": 42110000,
+    "monthRevenue": 680000000,
+    "ytdRevenue": 20030000000,
+    "monthForecast": 1320000000,
     "top5": [
       {
         "brand": "YDY뉴트리션",
-        "name": "폴라초임계오메가3",
-        "dailyRevenue": 4610000,
-        "dailyQty": 247
+        "name": "프로바이오 에스엘비(SLB)",
+        "dailyRevenue": 7610000,
+        "dailyQty": 204
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "퓨어 리포좀 글루타치온",
-        "dailyRevenue": 3520000,
-        "dailyQty": 199
+        "name": "폴라초임계오메가3",
+        "dailyRevenue": 4120000,
+        "dailyQty": 214
       },
       {
         "brand": "YDY뉴트리션",
         "name": "파이토 레드큐민",
-        "dailyRevenue": 2660000,
-        "dailyQty": 171
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "마그듀오 K2",
-        "dailyRevenue": 2430000,
-        "dailyQty": 132
+        "dailyRevenue": 3470000,
+        "dailyQty": 118
       },
       {
         "brand": "YDY뉴트리션",
         "name": "액티브비큐텐",
-        "dailyRevenue": 2410000,
-        "dailyQty": 72
+        "dailyRevenue": 3370000,
+        "dailyQty": 129
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "액티브헴철",
+        "dailyRevenue": 3190000,
+        "dailyQty": 122
       }
     ]
   },
   "weekly": {
     "ok": true,
-    "baseDate": "2026년 12월 9일",
-    "weekLabel": "2026년 50주차",
-    "pbMonthShipment": 340000000,
+    "baseDate": "2026년 12월 16일",
+    "weekLabel": "2026년 51주차",
+    "pbMonthShipment": 625000000,
     "pbYtdShipment": 17270000000,
-    "gbMonth": 1,
+    "gbMonth": 2940000000,
     "gbYtd": 77430000000,
     "targetAchievement": "85.8%",
     "annualTarget": 55000000000,
