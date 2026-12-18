@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-18T06:10:51.784Z",
+  "updatedAt": "2026-12-18T13:36:32.742Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.17 16:07",
-    "period": "12월 1일 ~ 16일",
-    "todayRevenue": 46400000,
-    "monthRevenue": 700000000,
-    "ytdRevenue": 20060000000,
-    "monthForecast": 1360000000,
+    "lastUpdate": "2026.12.18 16:12",
+    "period": "12월 1일 ~ 17일",
+    "todayRevenue": 28880000,
+    "monthRevenue": 730000000,
+    "ytdRevenue": 20080000000,
+    "monthForecast": 1330000000,
     "top5": [
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 10200000,
-        "dailyQty": 535
+        "dailyRevenue": 3400000,
+        "dailyQty": 176
       },
       {
         "brand": "YDY뉴트리션",
         "name": "프로바이오 에스엘비(SLB)",
-        "dailyRevenue": 3850000,
-        "dailyQty": 105
+        "dailyRevenue": 2890000,
+        "dailyQty": 67
+      },
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 맥스 60",
+        "dailyRevenue": 2550000,
+        "dailyQty": 108
       },
       {
         "brand": "YDY뉴트리션",
         "name": "액티브비큐텐",
-        "dailyRevenue": 3450000,
-        "dailyQty": 120
-      },
-      {
-        "brand": "파이토알엑스",
-        "name": "트룰리 알티지 오메가3 1100",
-        "dailyRevenue": 3010000,
-        "dailyQty": 45
+        "dailyRevenue": 2320000,
+        "dailyQty": 75
       },
       {
         "brand": "YDY뉴트리션",
         "name": "파이토 레드큐민",
-        "dailyRevenue": 2800000,
-        "dailyQty": 77
+        "dailyRevenue": 2060000,
+        "dailyQty": 57
       }
     ]
   },
