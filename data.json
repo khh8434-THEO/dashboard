@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-22T05:22:38.264Z",
+  "updatedAt": "2026-12-22T13:24:13.488Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.21 16:17",
-    "period": "12월 1일 ~ 21일",
-    "todayRevenue": 27170000,
-    "monthRevenue": 820000000,
-    "ytdRevenue": 20180000000,
-    "monthForecast": 1210000000,
+    "lastUpdate": "2026.12.22 16:13",
+    "period": "12월 1일 ~ 22일",
+    "todayRevenue": 50730000,
+    "monthRevenue": 870000000,
+    "ytdRevenue": 20220000000,
+    "monthForecast": 1220000000,
     "top5": [
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 맥스 60",
+        "dailyRevenue": 6920000,
+        "dailyQty": 298
+      },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 3850000,
-        "dailyQty": 201
+        "dailyRevenue": 5120000,
+        "dailyQty": 265
+      },
+      {
+        "brand": "YDY뉴트리션",
+        "name": "코랄칼마디 K2",
+        "dailyRevenue": 3760000,
+        "dailyQty": 181
       },
       {
         "brand": "YDY뉴트리션",
         "name": "프로바이오 에스엘비(SLB)",
-        "dailyRevenue": 3320000,
-        "dailyQty": 79
+        "dailyRevenue": 3590000,
+        "dailyQty": 111
       },
       {
-        "brand": "YDY뉴트리션",
-        "name": "파이토 레드큐민",
-        "dailyRevenue": 3310000,
-        "dailyQty": 82
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "액티브비큐텐",
-        "dailyRevenue": 2110000,
-        "dailyQty": 74
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "마그듀오 K2",
-        "dailyRevenue": 1980000,
-        "dailyQty": 106
+        "brand": "데이타민",
+        "name": "칼마디K2 미네랄",
+        "dailyRevenue": 3010000,
+        "dailyQty": 78
       }
     ]
   },
