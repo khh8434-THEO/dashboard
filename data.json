@@ -1,57 +1,57 @@
 {
-  "updatedAt": "2026-12-23T06:57:55.193Z",
+  "updatedAt": "2026-12-23T14:40:31.598Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.22 16:13",
+    "lastUpdate": "2026.12.23 16:06",
     "period": "12월 1일 ~ 22일",
-    "todayRevenue": 50730000,
-    "monthRevenue": 870000000,
-    "ytdRevenue": 20220000000,
-    "monthForecast": 1220000000,
+    "todayRevenue": 35950000,
+    "monthRevenue": 890000000,
+    "ytdRevenue": 20240000000,
+    "monthForecast": 1250000000,
     "top5": [
       {
         "brand": "한독 테라큐민",
         "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 6920000,
-        "dailyQty": 298
+        "dailyRevenue": 6610000,
+        "dailyQty": 290
       },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 5120000,
-        "dailyQty": 265
+        "dailyRevenue": 3560000,
+        "dailyQty": 185
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "코랄칼마디 K2",
-        "dailyRevenue": 3760000,
-        "dailyQty": 181
+        "name": "마그듀오 K2",
+        "dailyRevenue": 2820000,
+        "dailyQty": 143
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "프로바이오 에스엘비(SLB)",
-        "dailyRevenue": 3590000,
-        "dailyQty": 111
+        "name": "썬 비타민D3 & K2",
+        "dailyRevenue": 2650000,
+        "dailyQty": 156
       },
       {
-        "brand": "데이타민",
-        "name": "칼마디K2 미네랄",
-        "dailyRevenue": 3010000,
-        "dailyQty": 78
+        "brand": "YDY뉴트리션",
+        "name": "파이토 레드큐민",
+        "dailyRevenue": 2480000,
+        "dailyQty": 69
       }
     ]
   },
   "weekly": {
     "ok": true,
-    "baseDate": "2026년 12월 16일",
-    "weekLabel": "2026년 51주차",
-    "pbMonthShipment": 625000000,
+    "baseDate": "2026년 12월 23일",
+    "weekLabel": "2026년 52주차",
+    "pbMonthShipment": 835000000,
     "pbYtdShipment": 17270000000,
-    "gbMonth": 2940000000,
+    "gbMonth": 4040000000,
     "gbYtd": 77430000000,
-    "targetAchievement": "85.8%",
+    "targetAchievement": "92.2%",
     "annualTarget": 55000000000,
-    "annualAchievement": "77.9%",
+    "annualAchievement": "83.7%",
     "period": "2026년 누적"
   },
   "stock": {
