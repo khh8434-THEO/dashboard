@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-24T01:07:06.047Z",
+  "updatedAt": "2026-12-24T08:13:51.802Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.23 16:06",
-    "period": "12월 1일 ~ 22일",
-    "todayRevenue": 35950000,
-    "monthRevenue": 890000000,
-    "ytdRevenue": 20240000000,
+    "lastUpdate": "2026.12.24 16:13",
+    "period": "12월 1일 ~ 23일",
+    "todayRevenue": 39650000,
+    "monthRevenue": 930000000,
+    "ytdRevenue": 20280000000,
     "monthForecast": 1250000000,
     "top5": [
       {
         "brand": "한독 테라큐민",
         "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 6610000,
-        "dailyQty": 290
+        "dailyRevenue": 6570000,
+        "dailyQty": 279
+      },
+      {
+        "brand": "데이타민",
+        "name": "초임계 알티지 오메가3 1000",
+        "dailyRevenue": 6300000,
+        "dailyQty": 378
+      },
+      {
+        "brand": "한독 테라큐민",
+        "name": "한독 테라큐민 슈퍼플러스 100",
+        "dailyRevenue": 2870000,
+        "dailyQty": 84
       },
       {
         "brand": "YDY뉴트리션",
         "name": "폴라초임계오메가3",
-        "dailyRevenue": 3560000,
-        "dailyQty": 185
+        "dailyRevenue": 2520000,
+        "dailyQty": 130
       },
       {
         "brand": "YDY뉴트리션",
         "name": "마그듀오 K2",
-        "dailyRevenue": 2820000,
-        "dailyQty": 143
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "썬 비타민D3 & K2",
-        "dailyRevenue": 2650000,
-        "dailyQty": 156
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "파이토 레드큐민",
-        "dailyRevenue": 2480000,
-        "dailyQty": 69
+        "dailyRevenue": 2280000,
+        "dailyQty": 115
       }
     ]
   },
