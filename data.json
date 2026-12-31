@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-31T03:23:18.107Z",
+  "updatedAt": "2026-12-31T11:54:07.390Z",
   "daily": {
     "ok": true,
-    "lastUpdate": "2026.12.30 16:12",
-    "period": "12월 1일 ~ 29일",
-    "todayRevenue": 31150000,
-    "monthRevenue": 1120000000,
-    "ytdRevenue": 20480000000,
-    "monthForecast": 1200000000,
+    "lastUpdate": "2026.12.31 17:02",
+    "period": "12월 1일 ~ 31일",
+    "todayRevenue": 34730000,
+    "monthRevenue": 1170000000,
+    "ytdRevenue": 20520000000,
+    "monthForecast": 1170000000,
     "top5": [
+      {
+        "brand": "데이타민",
+        "name": "칼마디K2 미네랄",
+        "dailyRevenue": 9100000,
+        "dailyQty": 237
+      },
       {
         "brand": "한독 테라큐민",
         "name": "한독 테라큐민 맥스 60",
-        "dailyRevenue": 5120000,
-        "dailyQty": 214
-      },
-      {
-        "brand": "YDY뉴트리션",
-        "name": "폴라초임계오메가3",
-        "dailyRevenue": 2710000,
-        "dailyQty": 133
+        "dailyRevenue": 5040000,
+        "dailyQty": 212
       },
       {
         "brand": "YDY뉴트리션",
         "name": "피크노제놀 큐텐",
-        "dailyRevenue": 2270000,
-        "dailyQty": 50
+        "dailyRevenue": 2640000,
+        "dailyQty": 62
       },
       {
-        "brand": "한독 테라큐민",
-        "name": "한독 테라큐민 슈퍼플러스 100",
-        "dailyRevenue": 1900000,
-        "dailyQty": 56
+        "brand": "데이타민",
+        "name": "클린 화이버",
+        "dailyRevenue": 2290000,
+        "dailyQty": 111
       },
       {
         "brand": "YDY뉴트리션",
-        "name": "마그듀오 K2",
-        "dailyRevenue": 1840000,
-        "dailyQty": 190
+        "name": "폴라초임계오메가3",
+        "dailyRevenue": 2160000,
+        "dailyQty": 308
       }
     ]
   },
